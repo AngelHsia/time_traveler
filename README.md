@@ -20,11 +20,9 @@ Not bit-reproducible, as stated in the paper: the ACE-Step sweep points of Figur
 git clone https://github.com/AngelHsia/time_traveler.git && cd time_traveler
 export ERA_MARKET_ROOT=$PWD          # the repository root is the working directory of all scripts (default if unset: ~/era_market)
 
-uv venv --python 3.11 venv
-uv pip install --python venv/bin/python --index-url https://download.pytorch.org/whl/cu124 torch==2.5.1 torchaudio==2.5.1 torchvision==0.20.1
-uv pip install --python venv/bin/python -r requirements/main.txt
+bash scripts/setup_envs.sh main                        # ./venv (needs uv); versions in requirements/main.lock.txt
 bash scripts/setup_external.sh code pylibs clews      # ACE-Step, CLEWS, MuseControlLite at pinned commits; CLEWS libraries and checkpoint (2.4 GB)
-bash scripts/setup_envs.sh ace                         # optional: ace | mcl | stemfx | ess (mcl needs a Hugging Face login with access to stabilityai/stable-audio-open-1.0)
+bash scripts/setup_envs.sh ace                         # optional, separate environments: ace | mcl | stemfx | ess (mcl needs a Hugging Face login with access to stabilityai/stable-audio-open-1.0)
 ```
 
 CUDA 12.4 wheels do not run on Blackwell GPUs (use torch >= 2.7 with CUDA 12.8, not tested). Model weights come from the Hugging Face Hub on first use (revisions in `THIRD_PARTY.md`).

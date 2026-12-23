@@ -1,9 +1,13 @@
 #!/bin/bash
-# Create one of the optional environments in the repository root (ERA_MARKET_ROOT). The main environment is described in the README.
-# usage: bash scripts/setup_envs.sh ace|mcl|stemfx|ess      (needs uv, scripts/setup_external.sh code, and for mcl a Hugging Face login)
+# Create one of the virtual environments in the repository root (ERA_MARKET_ROOT). They are separate because their torch / numpy versions conflict.
+# usage: bash scripts/setup_envs.sh main|ace|mcl|stemfx|ess      (needs uv; ace and mcl also need `bash scripts/setup_external.sh code` first, mcl a Hugging Face login)
 set -euo pipefail
 ROOT=${ERA_MARKET_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}; cd "$ROOT"
-case ${1:?ace|mcl|stemfx|ess} in
+case ${1:?main|ace|mcl|stemfx|ess} in
+  main)  # CUDA 12.4 wheels (do not run on Blackwell GPUs); the tested versions are in requirements/main.lock.txt
+    uv venv --python 3.11 venv
+    uv pip install --python venv/bin/python --index-url https://download.pytorch.org/whl/cu124 torch==2.5.1 torchaudio==2.5.1 torchvision==0.20.1
+    uv pip install --python venv/bin/python -r requirements/main.txt ;;
   ace)  # requirements of the pinned ACE-Step checkout without flash-attn (compiled from source, not used), safetensors overridden to the version of the paper runs
     t=$(mktemp -d); grep -v "^flash-attn; sys_platform == 'linux'" ext/ACE-Step-1.5/requirements.txt > "$t/req.txt"; echo "safetensors==0.8.0" > "$t/override.txt"
     uv venv --python 3.11 venv_ace
