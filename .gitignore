@@ -24,6 +24,13 @@
 *.done
 *.log
 
+# Tier-B bundle (per-clip evaluation embeddings, see README) and Discogs-VI metadata
+/results/*_eval.json
+/results/*_eval_emb.npz
+/tierB_bundle.tar.gz
+/main.zip
+/main/
+
 # audio, model weights and caches
 *.wav
 *.flac

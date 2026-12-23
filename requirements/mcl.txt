@@ -1,6 +1,9 @@
-# `venv_mcl` (Python 3.11): SongEcho / MuseControlLite baselines (src/27_musecontrol.py, src/100_songecho_sao.py). pivot_report.py also ran here but works in `venv`.
-# NOT re-installed or run during the clean-up. Versions as recorded for the paper runs (repro/environment.txt). The base model stabilityai/stable-audio-open-1.0 is gated
-# on Hugging Face: accept its terms and log in before running these scripts.
+# `venv_mcl` (Python 3.11): SongEcho / MuseControlLite baselines (src/27_musecontrol.py, src/100_songecho_sao.py). Install with `bash scripts/setup_envs.sh mcl`.
+# Pins as recorded for the paper runs (repro/environment.txt); matplotlib, wandb, gdown and madmom are not in that record and were added during the clean-up test
+# (madmom: the fork named in MuseControlLite's requirements, built from source, plus setuptools / wheel / cython as build tools).
+# Tested 2026-12-23: environment builds; src/27_musecontrol.py (MuseControlLite) and src/100_songecho_sao.py (SongEcho_base) generated clips. `mcl.lock.txt` is the complete freeze.
+# stabilityai/stable-audio-open-1.0 is gated on Hugging Face: accept its terms and log in first.
+--extra-index-url https://download.pytorch.org/whl/cu124
 accelerate==1.15.0
 diffusers @ git+https://github.com/fundwotsai2001/diffusers.git@005980c6ef4830b746caf1b4a42bf9facb3cf092
 huggingface_hub==0.36.2
@@ -15,3 +18,6 @@ torch==2.6.0+cu124
 torchaudio==2.6.0+cu124
 torchsde==0.2.6
 transformers==4.46.1
+matplotlib==3.11.2
+wandb==0.32.0
+gdown==7.0.1

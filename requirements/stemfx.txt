@@ -1,9 +1,7 @@
-# `venv_stemfx` (Python 3.11): StemFX baselines (src/211_stemfx_baseline.py, src/215_stemfx_pipeline.sh).
-# NOT re-installed or run during the clean-up. Only the package version is documented in the original project (stemfx 0.2.0, which provides the `multiafx` module);
-# the versions of the other packages of this environment were not recorded.
+# `venv_stemfx` (Python 3.11): StemFX baselines (src/211_stemfx_baseline.py, src/215_stemfx_pipeline.sh). Install with `bash scripts/setup_envs.sh stemfx`.
+# The original project recorded only the package version (stemfx 0.2.0, which provides the `multiafx` module); the other versions were chosen during the clean-up test:
+# torch 2.5.1+cu124 as in the main environment, everything else as resolved by pip (see `stemfx.lock.txt`).
+# Tested 2026-12-23: environment builds; src/211_stemfx_baseline.py ran on a 6-clip reference set and 2 evaluation clips (plumbing only). `stemfx.lock.txt` is the complete freeze.
 stemfx==0.2.0
 pandas
-numpy
 soundfile
-torch
-torchaudio

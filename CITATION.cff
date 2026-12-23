@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Time-Traveler: Shifting Cover Songs Across Eras"
+type: software
+authors:
+  - given-names: "James"
+    family-names: "Christian"
+  - given-names: "Jefferson"
+    family-names: "Dionisio"
+  - given-names: "Liang-Yu"
+    family-names: "Hsia"
+repository-code: "https://github.com/AngelHsia/time_traveler"
+license: Apache-2.0

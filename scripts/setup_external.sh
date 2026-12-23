@@ -24,8 +24,11 @@ import os
 from huggingface_hub import snapshot_download
 root = os.environ["ERA_MARKET_ROOT"]; rev = "5b01e10b009dc21a98294b848898426051b5a1a7"
 p = snapshot_download("fundwotsai2001/Text-to-Music_control_family", revision=rev); d = os.path.join(root, "ext", "Text-to-Music_control_family")
-os.makedirs(os.path.dirname(d), exist_ok=True)
-if not os.path.lexists(d): os.symlink(p, d)
+# a real directory of per-file links (not one link to the snapshot): the jobs `cd ext/Text-to-Music_control_family` and then use ../../ paths
+for dp, _, fns in os.walk(p):
+    sub = os.path.join(d, os.path.relpath(dp, p)); os.makedirs(sub, exist_ok=True)
+    for f in fns:
+        if not os.path.lexists(os.path.join(sub, f)): os.symlink(os.path.join(dp, f), os.path.join(sub, f))
 print(d, "->", p)
 P
         ;;
