@@ -1,0 +1,3 @@
+Frozen before generation. V validation originals, four per decade. Random seed 0.
+Existing augmented LoRA e3 and epoch-24 adapters s0/s1 at dose 5, static s0 at its original dose 1 (constant vector). Strength .5, neutral caption, decoding seeds 0 and 1.
+Primary V probe: mean gap of both era checkpoints minus static within clip, averaged across five non-source requests. Pass iff both encoders have positive lower limits in paired clip percentile 95% intervals (50000 draws, seed 0, sorted IDs). Report matched s0 and s1 separately too. A probe secondary. All targets reported. Stem retrieval descriptive.

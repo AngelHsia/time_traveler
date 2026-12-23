@@ -1,0 +1,186 @@
+MusicGen adapter, full-mix chroma, A24
+   V gap MERT +0.566 [+0.505,+0.627] MuQ +0.449 [+0.385,+0.521] | A gap MERT +0.716 [+0.634,+0.806] MuQ +0.650 [+0.571,+0.733] | target top-1 V 0.731/0.658
+   non-source: CLEWS 0.506 dist 3.141 chroma 0.614 remix 0.792 | neutral CLEWS 0.583 | content sets 3/3
+MusicGen adapter, accompaniment chroma, A24
+   V gap MERT +0.590 [+0.522,+0.660] MuQ +0.482 [+0.423,+0.541] | A gap MERT +0.651 [+0.584,+0.724] MuQ +0.596 [+0.541,+0.652] | target top-1 V 0.744/0.647
+   non-source: CLEWS 0.561 dist 3.000 chroma 0.683 remix 0.803 | neutral CLEWS 0.625 | content sets 3/3
+MusicGen adapter, full-mix chroma, V24
+   V gap MERT +0.573 [+0.514,+0.635] MuQ +0.457 [+0.405,+0.509] | A gap MERT +0.679 [+0.631,+0.732] MuQ +0.614 [+0.541,+0.693] | target top-1 V 0.742/0.619
+   non-source: CLEWS 0.569 dist 3.075 chroma 0.628 remix 0.817 | neutral CLEWS 0.569 | content sets 3/3
+MusicGen adapter, accompaniment chroma, V24
+   V gap MERT +0.566 [+0.518,+0.617] MuQ +0.428 [+0.379,+0.477] | A gap MERT +0.698 [+0.631,+0.774] MuQ +0.618 [+0.560,+0.681] | target top-1 V 0.728/0.600
+   non-source: CLEWS 0.606 dist 3.001 chroma 0.731 remix 0.803 | neutral CLEWS 0.597 | content sets 3/3
+ACE adapter dose 5, cover-nofsq 1.0, A24
+   V gap MERT +0.023 [-0.004,+0.050] MuQ +0.009 [-0.015,+0.033] | A gap MERT +0.095 [+0.043,+0.153] MuQ +0.030 [-0.014,+0.068] | target top-1 V 0.171/0.129
+   non-source: CLEWS 0.979 dist 0.787 chroma 0.921 remix 0.992 | neutral CLEWS 1.000 | content sets 2/2
+ACE static, cover-nofsq 1.0, A24
+   V gap MERT -0.012 [-0.072,+0.043] MuQ -0.006 [-0.046,+0.025] | A gap MERT +0.001 [-0.030,+0.030] MuQ +0.007 [-0.041,+0.057] | target top-1 V 0.125/0.117
+   non-source: CLEWS 1.000 dist 0.522 chroma 0.983 remix 1.000 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .5, A24
+   V gap MERT +0.054 [+0.023,+0.088] MuQ +0.039 [+0.016,+0.064] | A gap MERT +0.073 [+0.036,+0.107] MuQ +0.061 [+0.034,+0.087] | target top-1 V 0.192/0.163
+   non-source: CLEWS 1.000 dist 0.422 chroma 1.000 remix 1.000 | neutral CLEWS 1.000 | content sets 2/2
+ACE static, cover 1.0 noise .5, A24
+   V gap MERT -0.013 [-0.048,+0.021] MuQ -0.013 [-0.045,+0.011] | A gap MERT -0.000 [-0.045,+0.041] MuQ -0.013 [-0.041,+0.015] | target top-1 V 0.133/0.142
+   non-source: CLEWS 1.000 dist 0.358 chroma 1.000 remix 1.000 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, A24
+   V gap MERT +0.136 [+0.090,+0.182] MuQ +0.109 [+0.070,+0.149] | A gap MERT +0.277 [+0.208,+0.351] MuQ +0.217 [+0.145,+0.289] | target top-1 V 0.267/0.233
+   non-source: CLEWS 0.871 dist 1.906 chroma 0.812 remix 0.967 | neutral CLEWS 0.938 | content sets 2/2
+ACE static, cover 1.0 noise .25, A24
+   V gap MERT -0.041 [-0.096,+0.011] MuQ -0.007 [-0.057,+0.045] | A gap MERT +0.007 [-0.054,+0.076] MuQ +0.034 [-0.005,+0.076] | target top-1 V 0.117/0.108
+   non-source: CLEWS 0.975 dist 1.537 chroma 0.908 remix 0.992 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .15, A24
+   V gap MERT +0.135 [+0.072,+0.209] MuQ +0.152 [+0.091,+0.220] | A gap MERT +0.305 [+0.236,+0.382] MuQ +0.293 [+0.222,+0.366] | target top-1 V 0.246/0.200
+   non-source: CLEWS 0.600 dist 2.801 chroma 0.483 remix 0.875 | neutral CLEWS 0.688 | content sets 2/2
+ACE static, cover 1.0 noise .15, A24
+   V gap MERT -0.047 [-0.110,+0.011] MuQ +0.009 [-0.050,+0.067] | A gap MERT -0.005 [-0.089,+0.079] MuQ -0.005 [-0.071,+0.064] | target top-1 V 0.167/0.192
+   non-source: CLEWS 0.658 dist 2.522 chroma 0.700 remix 0.833 | neutral CLEWS 0.708 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .1, A24
+   V gap MERT +0.169 [+0.106,+0.236] MuQ +0.139 [+0.079,+0.201] | A gap MERT +0.294 [+0.217,+0.378] MuQ +0.286 [+0.221,+0.354] | target top-1 V 0.300/0.300
+   non-source: CLEWS 0.329 dist 3.377 chroma 0.287 remix 0.704 | neutral CLEWS 0.417 | content sets 2/2
+ACE static, cover 1.0 noise .1, A24
+   V gap MERT -0.019 [-0.078,+0.038] MuQ +0.028 [-0.039,+0.094] | A gap MERT +0.044 [-0.077,+0.172] MuQ +0.026 [-0.054,+0.113] | target top-1 V 0.183/0.158
+   non-source: CLEWS 0.350 dist 3.244 chroma 0.375 remix 0.733 | neutral CLEWS 0.333 | content sets 1/1
+ACE adapter dose 8, cover 1.0 noise .25, A24
+   V gap MERT +0.124 [+0.035,+0.221] MuQ +0.099 [+0.002,+0.201] | A gap MERT +0.286 [+0.198,+0.374] MuQ +0.215 [+0.098,+0.338] | target top-1 V 0.200/0.246
+   non-source: CLEWS 0.667 dist 2.741 chroma 0.496 remix 0.892 | neutral CLEWS 0.938 | content sets 2/2
+ACE adapter dose 12, cover 1.0 noise .25, A24
+   V gap MERT +0.193 [+0.069,+0.323] MuQ +0.119 [-0.036,+0.286] | A gap MERT +0.164 [+0.023,+0.305] MuQ +0.174 [+0.041,+0.311] | target top-1 V 0.212/0.167
+   non-source: CLEWS 0.225 dist 3.587 chroma 0.175 remix 0.688 | neutral CLEWS 0.979 | content sets 2/2
+ACE adapter dose 5, cover 0.5, A24 (stored)
+   V gap MERT +0.221 [+0.186,+0.259] MuQ +0.210 [+0.161,+0.260] | A gap MERT +0.515 [+0.450,+0.586] MuQ +0.486 [+0.429,+0.546] | target top-1 V 0.446/0.429
+   non-source: CLEWS 0.037 dist 3.937 chroma 0.056 remix 0.348 | neutral CLEWS 0.052 | content sets 2/2
+ACE static, cover 0.5, A24 (stored)
+   V gap MERT +0.022 [-0.046,+0.101] MuQ +0.013 [-0.037,+0.072] | A gap MERT +0.004 [-0.049,+0.061] MuQ -0.053 [-0.099,-0.003] | target top-1 V 0.142/0.175
+   non-source: CLEWS 0.058 dist 3.960 chroma 0.050 remix 0.358 | neutral CLEWS 0.042 | content sets 1/1
+ACE adapter dose 5, cover 0.5, V24
+   V gap MERT +0.188 [+0.142,+0.234] MuQ +0.191 [+0.150,+0.232] | A gap MERT +0.447 [+0.406,+0.487] MuQ +0.447 [+0.406,+0.489] | target top-1 V 0.446/0.404
+   non-source: CLEWS 0.062 dist 3.906 chroma 0.042 remix 0.356 | neutral CLEWS 0.062 | content sets 2/2
+ACE static, cover 0.5, V24
+   V gap MERT +0.013 [-0.050,+0.078] MuQ +0.007 [-0.052,+0.070] | A gap MERT -0.017 [-0.072,+0.043] MuQ -0.040 [-0.103,+0.022] | target top-1 V 0.125/0.167
+   non-source: CLEWS 0.079 dist 3.902 chroma 0.058 remix 0.417 | neutral CLEWS 0.104 | content sets 1/1
+MusicGen shuffled-label control, full-mix chroma, A24
+   V gap MERT +0.024 [-0.037,+0.086] MuQ +0.035 [-0.009,+0.079] | A gap MERT +0.002 [-0.049,+0.055] MuQ +0.001 [-0.048,+0.056] | target top-1 V 0.194/0.214
+   non-source: CLEWS 0.569 dist 3.027 chroma 0.692 remix 0.844 | neutral CLEWS 0.569 | content sets 3/3
+MusicGen shuffled-label control, accompaniment chroma, A24
+   V gap MERT +0.018 [-0.037,+0.077] MuQ +0.009 [-0.037,+0.060] | A gap MERT -0.024 [-0.068,+0.018] MuQ -0.039 [-0.080,+0.000] | target top-1 V 0.142/0.167
+   non-source: CLEWS 0.600 dist 2.964 chroma 0.728 remix 0.833 | neutral CLEWS 0.611 | content sets 3/3
+MusicGen shuffled-label control, full-mix chroma, V24
+   V gap MERT +0.041 [-0.005,+0.087] MuQ +0.034 [-0.010,+0.082] | A gap MERT +0.007 [-0.034,+0.048] MuQ +0.023 [-0.023,+0.072] | target top-1 V 0.186/0.192
+   non-source: CLEWS 0.556 dist 2.991 chroma 0.692 remix 0.817 | neutral CLEWS 0.556 | content sets 3/3
+MusicGen shuffled-label control, accompaniment chroma, V24
+   V gap MERT +0.034 [-0.020,+0.094] MuQ +0.011 [-0.033,+0.055] | A gap MERT +0.001 [-0.037,+0.038] MuQ +0.048 [-0.012,+0.114] | target top-1 V 0.178/0.189
+   non-source: CLEWS 0.556 dist 2.969 chroma 0.764 remix 0.797 | neutral CLEWS 0.611 | content sets 3/3
+ACE adapter dose 5, cover 1.0 noise .25, V24
+   V gap MERT +0.128 [+0.073,+0.185] MuQ +0.091 [+0.040,+0.146] | A gap MERT +0.230 [+0.152,+0.305] MuQ +0.226 [+0.178,+0.277] | target top-1 V 0.242/0.283
+   non-source: CLEWS 0.812 dist 2.096 chroma 0.833 remix 0.925 | neutral CLEWS 0.896 | content sets 2/2
+ACE static, cover 1.0 noise .25, V24
+   V gap MERT -0.024 [-0.070,+0.024] MuQ -0.012 [-0.078,+0.051] | A gap MERT +0.012 [-0.042,+0.066] MuQ -0.012 [-0.058,+0.038] | target top-1 V 0.133/0.125
+   non-source: CLEWS 0.917 dist 1.785 chroma 0.983 remix 0.975 | neutral CLEWS 0.958 | content sets 1/1
+MusicGen-Melody prompts, A24
+   V gap MERT +0.308 [+0.226,+0.398] MuQ +0.118 [+0.061,+0.178] | A gap MERT +0.317 [+0.266,+0.368] MuQ +0.201 [+0.131,+0.268] | target top-1 V 0.450/0.400
+   non-source: CLEWS 0.306 dist 3.462 chroma 0.644 remix 0.739 | neutral CLEWS 0.375 | content sets 1/1
+ACE adapter dose 1, cover 1.0 noise .25, A24
+   V gap MERT +0.002 [-0.028,+0.032] MuQ +0.035 [-0.003,+0.077] | A gap MERT +0.049 [+0.012,+0.084] MuQ +0.035 [-0.005,+0.074] | target top-1 V 0.163/0.188
+   non-source: CLEWS 0.933 dist 1.568 chroma 0.900 remix 0.983 | neutral CLEWS 0.958 | content sets 2/2
+ACE adapter dose 2, cover 1.0 noise .25, A24
+   V gap MERT +0.072 [+0.031,+0.113] MuQ +0.069 [+0.035,+0.104] | A gap MERT +0.115 [+0.071,+0.162] MuQ +0.104 [+0.056,+0.149] | target top-1 V 0.196/0.188
+   non-source: CLEWS 0.942 dist 1.612 chroma 0.896 remix 0.996 | neutral CLEWS 0.979 | content sets 2/2
+ACE adapter dose 3, cover 1.0 noise .25, A24
+   V gap MERT +0.085 [+0.033,+0.137] MuQ +0.058 [+0.025,+0.091] | A gap MERT +0.193 [+0.137,+0.253] MuQ +0.162 [+0.110,+0.219] | target top-1 V 0.233/0.192
+   non-source: CLEWS 0.938 dist 1.674 chroma 0.883 remix 0.979 | neutral CLEWS 0.938 | content sets 2/2
+ACE adapter dose 5, cover 0.5, seed set, A24
+   V gap MERT +0.159 [+0.100,+0.217] MuQ +0.111 [+0.059,+0.167] | A gap MERT +0.489 [+0.412,+0.583] MuQ +0.401 [+0.349,+0.458] | target top-1 V 0.375/0.300
+   non-source: CLEWS 0.042 dist 3.962 chroma 0.054 remix 0.300 | neutral CLEWS 0.104 | content sets 2/2
+ACE static, cover 0.5, seed set, A24
+   V gap MERT +0.003 [-0.016,+0.026] MuQ +0.001 [-0.013,+0.015] | A gap MERT +0.007 [-0.005,+0.019] MuQ +0.009 [-0.005,+0.023] | target top-1 V 0.150/0.225
+   non-source: CLEWS 0.083 dist 3.920 chroma 0.058 remix 0.275 | neutral CLEWS 0.083 | content sets 1/1
+ACE adapter dose 5, cover 0.5, seed set, V24
+   V gap MERT +0.145 [+0.088,+0.207] MuQ +0.108 [+0.058,+0.157] | A gap MERT +0.490 [+0.418,+0.574] MuQ +0.428 [+0.360,+0.504] | target top-1 V 0.375/0.312
+   non-source: CLEWS 0.079 dist 3.965 chroma 0.037 remix 0.379 | neutral CLEWS 0.083 | content sets 2/2
+ACE static, cover 0.5, seed set, V24
+   V gap MERT -0.004 [-0.023,+0.016] MuQ -0.011 [-0.028,+0.007] | A gap MERT -0.000 [-0.016,+0.014] MuQ -0.007 [-0.034,+0.020] | target top-1 V 0.158/0.175
+   non-source: CLEWS 0.058 dist 3.877 chroma 0.042 remix 0.450 | neutral CLEWS 0.042 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, seed set, A24
+   V gap MERT +0.149 [+0.104,+0.196] MuQ +0.121 [+0.079,+0.163] | A gap MERT +0.276 [+0.216,+0.342] MuQ +0.230 [+0.175,+0.282] | target top-1 V 0.287/0.212
+   non-source: CLEWS 0.875 dist 1.849 chroma 0.825 remix 0.975 | neutral CLEWS 1.000 | content sets 2/2
+ACE static, cover 1.0 noise .25, seed set, A24
+   V gap MERT -0.003 [-0.012,+0.003] MuQ -0.003 [-0.010,+0.003] | A gap MERT +0.002 [-0.004,+0.007] MuQ -0.002 [-0.009,+0.005] | target top-1 V 0.150/0.142
+   non-source: CLEWS 1.000 dist 1.346 chroma 0.900 remix 1.000 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, seed set, V24
+   V gap MERT +0.124 [+0.071,+0.181] MuQ +0.084 [+0.048,+0.118] | A gap MERT +0.258 [+0.188,+0.330] MuQ +0.174 [+0.128,+0.222] | target top-1 V 0.225/0.283
+   non-source: CLEWS 0.792 dist 2.235 chroma 0.854 remix 0.950 | neutral CLEWS 0.875 | content sets 2/2
+ACE static, cover 1.0 noise .25, seed set, V24
+   V gap MERT +0.000 [-0.008,+0.008] MuQ +0.000 [-0.005,+0.006] | A gap MERT +0.004 [-0.001,+0.010] MuQ +0.001 [-0.007,+0.009] | target top-1 V 0.167/0.167
+   non-source: CLEWS 0.933 dist 1.923 chroma 0.950 remix 1.000 | neutral CLEWS 0.958 | content sets 1/1
+MusicGen-Melody prompts, adapter inputs, ge 3, A24
+   V gap MERT +0.199 [+0.122,+0.282] MuQ +0.088 [-0.003,+0.185] | A gap MERT +0.115 [+0.016,+0.211] MuQ +0.116 [+0.044,+0.194] | target top-1 V 0.375/0.242
+   non-source: CLEWS 0.517 dist 3.161 chroma 0.683 remix 0.758 | neutral CLEWS 0.542 | content sets 1/1
+MusicGen-Melody prompts, adapter inputs, ge 10, A24
+   V gap MERT +0.297 [+0.201,+0.399] MuQ +0.127 [+0.036,+0.220] | A gap MERT +0.261 [+0.146,+0.375] MuQ +0.243 [+0.151,+0.339] | target top-1 V 0.442/0.300
+   non-source: CLEWS 0.325 dist 3.353 chroma 0.508 remix 0.725 | neutral CLEWS 0.542 | content sets 1/1
+MusicGen-Melody prompts, adapter inputs, ge 3, V24
+   V gap MERT +0.217 [+0.135,+0.308] MuQ +0.102 [+0.030,+0.174] | A gap MERT +0.167 [+0.076,+0.266] MuQ +0.120 [+0.051,+0.189] | target top-1 V 0.408/0.300
+   non-source: CLEWS 0.542 dist 3.041 chroma 0.617 remix 0.808 | neutral CLEWS 0.583 | content sets 1/1
+MusicGen-Melody prompts, adapter inputs, ge 10, V24
+   V gap MERT +0.268 [+0.182,+0.368] MuQ +0.095 [+0.006,+0.183] | A gap MERT +0.263 [+0.160,+0.374] MuQ +0.202 [+0.130,+0.286] | target top-1 V 0.475/0.283
+   non-source: CLEWS 0.433 dist 3.257 chroma 0.533 remix 0.717 | neutral CLEWS 0.583 | content sets 1/1
+MusicGen LEACE z adapter, full-mix chroma, A24
+   V gap MERT +0.467 [+0.416,+0.519] MuQ +0.405 [+0.349,+0.459] | A gap MERT +0.560 [+0.495,+0.629] MuQ +0.511 [+0.457,+0.569] | target top-1 V 0.667/0.589
+   non-source: CLEWS 0.503 dist 3.124 chroma 0.606 remix 0.775 | neutral CLEWS 0.514 | content sets 3/3
+MusicGen adapter, guidance gm 3 ge 3, A24
+   V gap MERT +0.281 [+0.219,+0.343] MuQ +0.199 [+0.139,+0.272] | A gap MERT +0.318 [+0.259,+0.378] MuQ +0.247 [+0.192,+0.303] | target top-1 V 0.528/0.400
+   non-source: CLEWS 0.525 dist 3.089 chroma 0.692 remix 0.797 | neutral CLEWS 0.583 | content sets 3/3
+MusicGen adapter, guidance gm 3 ge 6, A24
+   V gap MERT +0.436 [+0.375,+0.500] MuQ +0.331 [+0.269,+0.400] | A gap MERT +0.576 [+0.500,+0.659] MuQ +0.479 [+0.418,+0.544] | target top-1 V 0.642/0.564
+   non-source: CLEWS 0.522 dist 3.112 chroma 0.644 remix 0.800 | neutral CLEWS 0.583 | content sets 3/3
+MusicGen adapter, guidance gm 3 ge 15, A24
+   V gap MERT +0.636 [+0.571,+0.702] MuQ +0.489 [+0.420,+0.564] | A gap MERT +0.785 [+0.698,+0.878] MuQ +0.713 [+0.632,+0.799] | target top-1 V 0.792/0.675
+   non-source: CLEWS 0.458 dist 3.197 chroma 0.589 remix 0.742 | neutral CLEWS 0.583 | content sets 3/3
+MusicGen adapter, guidance gm 1 ge 10, A24
+   V gap MERT +0.714 [+0.642,+0.790] MuQ +0.548 [+0.491,+0.616] | A gap MERT +0.769 [+0.707,+0.836] MuQ +0.722 [+0.661,+0.791] | target top-1 V 0.800/0.683
+   non-source: CLEWS 0.228 dist 3.710 chroma 0.208 remix 0.642 | neutral CLEWS 0.194 | content sets 3/3
+MusicGen adapter, guidance gm 6 ge 10, A24
+   V gap MERT +0.384 [+0.334,+0.437] MuQ +0.297 [+0.250,+0.348] | A gap MERT +0.505 [+0.444,+0.574] MuQ +0.409 [+0.347,+0.477] | target top-1 V 0.575/0.494
+   non-source: CLEWS 0.631 dist 2.994 chroma 0.686 remix 0.853 | neutral CLEWS 0.528 | content sets 3/3
+ACE adapter dose 5, cover 0.5, 4 training seeds, A24
+   V gap MERT +0.218 [+0.166,+0.272] MuQ +0.125 [+0.076,+0.178] | A gap MERT +0.518 [+0.453,+0.595] MuQ +0.418 [+0.364,+0.479] | target top-1 V 0.452/0.317
+   non-source: CLEWS 0.048 dist 3.961 chroma 0.052 remix 0.310 | neutral CLEWS 0.094 | content sets 4/4
+ACE adapter dose 5, cover 0.5, training seed 2, A24
+   V gap MERT +0.203 [+0.138,+0.269] MuQ +0.140 [+0.075,+0.214] | A gap MERT +0.506 [+0.437,+0.580] MuQ +0.415 [+0.344,+0.494] | target top-1 V 0.458/0.308
+   non-source: CLEWS 0.058 dist 3.950 chroma 0.042 remix 0.317 | neutral CLEWS 0.042 | content sets 1/1
+ACE adapter dose 5, cover 0.5, training seed 3, A24
+   V gap MERT +0.351 [+0.290,+0.414] MuQ +0.136 [+0.085,+0.188] | A gap MERT +0.586 [+0.518,+0.663] MuQ +0.454 [+0.387,+0.535] | target top-1 V 0.600/0.358
+   non-source: CLEWS 0.050 dist 3.969 chroma 0.058 remix 0.325 | neutral CLEWS 0.125 | content sets 1/1
+ACE adapter dose 5, cover 0.5, 4 training seeds, V24
+   V gap MERT +0.216 [+0.158,+0.283] MuQ +0.144 [+0.091,+0.198] | A gap MERT +0.519 [+0.453,+0.594] MuQ +0.432 [+0.369,+0.505] | target top-1 V 0.442/0.342
+   non-source: CLEWS 0.071 dist 3.950 chroma 0.044 remix 0.363 | neutral CLEWS 0.125 | content sets 4/4
+ACE adapter dose 5, cover 0.5, training seed 2, V24
+   V gap MERT +0.215 [+0.122,+0.314] MuQ +0.135 [+0.066,+0.210] | A gap MERT +0.505 [+0.444,+0.573] MuQ +0.401 [+0.345,+0.471] | target top-1 V 0.425/0.300
+   non-source: CLEWS 0.058 dist 3.974 chroma 0.050 remix 0.342 | neutral CLEWS 0.167 | content sets 1/1
+ACE adapter dose 5, cover 0.5, training seed 3, V24
+   V gap MERT +0.359 [+0.291,+0.434] MuQ +0.224 [+0.149,+0.305] | A gap MERT +0.592 [+0.514,+0.678] MuQ +0.471 [+0.390,+0.564] | target top-1 V 0.592/0.442
+   non-source: CLEWS 0.067 dist 3.896 chroma 0.050 remix 0.350 | neutral CLEWS 0.167 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, 4 training seeds, A24
+   V gap MERT +0.148 [+0.108,+0.189] MuQ +0.129 [+0.091,+0.168] | A gap MERT +0.258 [+0.201,+0.321] MuQ +0.221 [+0.172,+0.268] | target top-1 V 0.283/0.235
+   non-source: CLEWS 0.896 dist 1.822 chroma 0.825 remix 0.973 | neutral CLEWS 1.000 | content sets 4/4
+ACE adapter dose 5, cover 1.0 noise .25, training seed 2, A24
+   V gap MERT +0.128 [+0.091,+0.162] MuQ +0.115 [+0.077,+0.156] | A gap MERT +0.228 [+0.169,+0.297] MuQ +0.194 [+0.148,+0.241] | target top-1 V 0.267/0.225
+   non-source: CLEWS 0.917 dist 1.814 chroma 0.833 remix 0.975 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, training seed 3, A24
+   V gap MERT +0.167 [+0.120,+0.218] MuQ +0.160 [+0.118,+0.203] | A gap MERT +0.251 [+0.186,+0.322] MuQ +0.231 [+0.178,+0.281] | target top-1 V 0.292/0.292
+   non-source: CLEWS 0.917 dist 1.775 chroma 0.817 remix 0.967 | neutral CLEWS 1.000 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, 4 training seeds, V24
+   V gap MERT +0.125 [+0.076,+0.180] MuQ +0.079 [+0.048,+0.109] | A gap MERT +0.249 [+0.179,+0.320] MuQ +0.163 [+0.118,+0.211] | target top-1 V 0.244/0.275
+   non-source: CLEWS 0.787 dist 2.212 chroma 0.842 remix 0.958 | neutral CLEWS 0.875 | content sets 4/4
+ACE adapter dose 5, cover 1.0 noise .25, training seed 2, V24
+   V gap MERT +0.105 [+0.055,+0.158] MuQ +0.062 [+0.019,+0.101] | A gap MERT +0.215 [+0.144,+0.289] MuQ +0.127 [+0.076,+0.179] | target top-1 V 0.233/0.250
+   non-source: CLEWS 0.783 dist 2.206 chroma 0.817 remix 0.958 | neutral CLEWS 0.875 | content sets 1/1
+ACE adapter dose 5, cover 1.0 noise .25, training seed 3, V24
+   V gap MERT +0.149 [+0.087,+0.214] MuQ +0.088 [+0.052,+0.126] | A gap MERT +0.264 [+0.176,+0.351] MuQ +0.176 [+0.114,+0.239] | target top-1 V 0.292/0.283
+   non-source: CLEWS 0.783 dist 2.173 chroma 0.842 remix 0.975 | neutral CLEWS 0.875 | content sets 1/1
+SongEcho base, A24
+   V gap MERT +0.049 [-0.012,+0.113] MuQ +0.027 [-0.014,+0.066] | A gap MERT +0.094 [+0.031,+0.165] MuQ +0.015 [-0.033,+0.066] | target top-1 V 0.233/0.192
+   non-source: CLEWS 0.872 dist 2.563 chroma 0.800 remix 0.975 | neutral CLEWS 0.944 | content sets 1/1
+SongEcho large, A24
+   V gap MERT +0.084 [+0.029,+0.142] MuQ +0.072 [+0.025,+0.115] | A gap MERT +0.078 [+0.025,+0.132] MuQ +0.039 [-0.005,+0.085] | target top-1 V 0.208/0.267
+   non-source: CLEWS 0.889 dist 2.532 chroma 0.794 remix 0.989 | neutral CLEWS 0.903 | content sets 1/1
