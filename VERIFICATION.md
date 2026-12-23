@@ -19,7 +19,7 @@
 | ACE-Step 1.5: `221_era_adapter_gen.py` with the era LoRA and the era adapter (dose 5, seed 0) | 3 clips of 30 s generated (inference only; the LoRA and adapter files were taken from the authors' copy) |
 | MuseControlLite (`27_musecontrol.py`, 2 clips x 2 eras) and SongEcho_base (`100_songecho_sao.py`, 2 clips x 2 eras) | 30 s clips generated, finite, different between eras (plumbing only; no quality or Era Gap measured) |
 | StemFX (`211_stemfx_baseline.py --mode proto --nref 1`) with `venv_stemfx` | with a reference set of 6 clips (one per decade) and 2 evaluation clips: 14 mixes and 14 accompaniment files of 30 s, finite, different between eras, plus `chains.json` (plumbing only; the 1,026-clip reference set of the paper was not run, and no quality was measured) |
-| Environments `ace`, `mcl`, `stemfx`, `ess` built by `scripts/setup_envs.sh` | the freeze of each environment equals its `requirements/*.lock.txt` |
+| Environments `main`, `ace`, `mcl`, `stemfx`, `ess` built by `scripts/setup_envs.sh` in a clean copy | the freeze of each environment equals its `requirements/*.lock.txt` (without the lock files as constraints, two unpinned dependencies of `main` had moved to newer releases, so the script passes them as constraints) |
 | Hard-coded path edits (`CHANGES.md`) | with `ERA_MARKET_ROOT` unset the scripts resolve the same paths as the originals; every other line equals the original |
 
 ## Not run
