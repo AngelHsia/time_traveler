@@ -3,7 +3,7 @@
 Code for the report *Time-Traveler: Shifting Cover Songs Across Eras* (James Christian, Jefferson Dionisio, Liang-Yu Hsia).
 We condition two cover-song generators, ACE-Step 1.5 and MusicGen-Melody, on a target decade and measure how far each generated cover moves toward that decade (**Era Gap**, from probes on MERT-v2 and MuQ embeddings) and how much of the original accompaniment it keeps (**CLEWS** retrieval).
 
-![Era Gap against content preservation](results/eval_extra/pivot_report.png)
+![Overview of Time-Traveler](docs/method.png)
 
 ## Installation
 
@@ -67,7 +67,7 @@ Era Gap on non-source requests and CLEWS top-1 of the accompaniment (A24, 24 cli
 | MuseControlLite | +0.085 | +0.058 | 0.883 |
 | StemFX | +0.009 | +0.001 | 1.000 |
 
-Regenerate Table 1 and the figure from the stored results, or recompute them from the evaluation embeddings:
+Regenerate Table 1 and Figure 3 (`results/eval_extra/pivot_report.png`) from the stored results, or recompute them from the evaluation embeddings:
 
 ```bash
 venv/bin/python src/eval_extra/pivot_report.py        # -> results/eval_extra/pivot_report.{md,png}
