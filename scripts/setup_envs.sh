@@ -9,7 +9,7 @@ case ${1:?main|ace|mcl|stemfx|ess} in
     uv venv --python 3.11 venv
     uv pip install --python venv/bin/python --index-url https://download.pytorch.org/whl/cu124 torch==2.5.1 torchaudio==2.5.1 torchvision==0.20.1
     uv pip install --python venv/bin/python -r requirements/main.txt -c requirements/main.lock.txt ;;
-  ace)  # requirements of the pinned ACE-Step checkout without flash-attn (compiled from source, not used), safetensors overridden to the version of the paper runs
+  ace)  # requirements of the pinned ACE-Step checkout without flash-attn (compiled from source, not used), safetensors overridden to the version of the report runs
     t=$(mktemp -d); grep -v "^flash-attn; sys_platform == 'linux'" ext/ACE-Step-1.5/requirements.txt > "$t/req.txt"; echo "safetensors==0.8.0" > "$t/override.txt"
     uv venv --python 3.11 venv_ace
     uv pip install --python venv_ace/bin/python --index-strategy unsafe-best-match -r "$t/req.txt" --override "$t/override.txt" -r requirements/ace.txt -c requirements/ace.lock.txt ;;

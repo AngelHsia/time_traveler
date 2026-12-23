@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write emb/A_eraz_onehot_s0.npy: the 6-d one-hot decade code of every dataset-A clip (float32, manifest row order, decades 1960s..2010s;
 all-zero row for the clips without a label). src/98_era_axis_lora.py standardises it on the training rows. On the full 1,290-row manifest the
-file is byte-identical to the one used for the paper (sha256 e327a70e036e0a72a76cf0c76833f75c4d3f4efbb597d7deaff0f4b87c8c1dca).
+file is byte-identical to the one used for the report (sha256 e327a70e036e0a72a76cf0c76833f75c4d3f4efbb597d7deaff0f4b87c8c1dca).
 usage (repository root): python scripts/make_onehot_z.py"""
 import csv, hashlib, os
 import numpy as np

@@ -1,5 +1,5 @@
 # `venv_mcl` (Python 3.11): SongEcho / MuseControlLite baselines (src/27_musecontrol.py, src/100_songecho_sao.py). Install with `bash scripts/setup_envs.sh mcl`.
-# Pins as recorded for the paper runs (repro/environment.txt); matplotlib, wandb, gdown and madmom are not in that record and were added during the clean-up test
+# Pins as recorded for the report runs (repro/environment.txt); matplotlib, wandb, gdown and madmom are not in that record and were added during the clean-up test
 # (madmom: the fork named in MuseControlLite's requirements, built from source, plus setuptools / wheel / cython as build tools).
 # Tested 2026-12-23: environment builds; src/27_musecontrol.py (MuseControlLite) and src/100_songecho_sao.py (SongEcho_base) generated clips. `mcl.lock.txt` is the complete freeze.
 # stabilityai/stable-audio-open-1.0 is gated on Hugging Face: accept its terms and log in first.

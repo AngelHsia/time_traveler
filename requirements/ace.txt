@@ -1,6 +1,6 @@
 # `venv_ace` (Python 3.11): ACE-Step 1.5 LoRA / era-adapter training and generation (src/136_*, 137_*, 220_*, 221_*, 222_*, 232_*, 233_*, eval_extra/pivot_ace_*).
-# Versions as recorded for the paper runs (repro/environment.txt, 2026-11-03). Install with `bash scripts/setup_envs.sh ace`, which adds the requirements of the
-# pinned ACE-Step checkout (without flash-attn, which is compiled from source and not used) and overrides its safetensors==0.7.0 with the 0.8.0 of the paper runs.
+# Versions as recorded for the report runs (repro/environment.txt, 2026-11-03). Install with `bash scripts/setup_envs.sh ace`, which adds the requirements of the
+# pinned ACE-Step checkout (without flash-attn, which is compiled from source and not used) and overrides its safetensors==0.7.0 with the 0.8.0 of the report runs.
 # Tested 2026-12-23: environment builds; inference of src/221_era_adapter_gen.py with the era LoRA and an era adapter ran (3 clips). Training was not run.
 # `ace.lock.txt` is the complete freeze of the tested environment (torchao / torchcodec resolved to their +cu130 builds).
 --extra-index-url https://download.pytorch.org/whl/cu128

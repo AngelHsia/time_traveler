@@ -1,5 +1,5 @@
 # Main environment `venv` (Python 3.11): preprocessing, probes, MusicGen adapter training / generation, evaluation, Table 1 / Figure 3.
-# Versions are the ones recorded for the paper runs (repro/environment.txt of the original project) and were installed unchanged for the clean-up test (matplotlib and yt-dlp
+# Versions are the ones recorded for the report runs (repro/environment.txt of the original project) and were installed unchanged for the clean-up test (matplotlib and yt-dlp
 # are not in that record: the versions installed for the test are given) on Python 3.11.14, NVIDIA RTX A6000, driver 550.163.01. The CUDA 12.4 wheels do not run on Blackwell GPUs (sm_120): use torch >= 2.7 with CUDA 12.8 wheels there
 # (not tested). `main.lock.txt` is the complete `pip freeze` of the tested environment.
 # Install with `bash scripts/setup_envs.sh main`, which installs torch from the cu124 index and then this file with `main.lock.txt` as constraints (so unpinned dependencies keep their tested versions).

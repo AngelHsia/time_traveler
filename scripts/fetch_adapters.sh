@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download the trained adapters of the paper (GitHub Release asset), verify them and unpack them into the repository root:
+# Download the trained adapters of the report (GitHub Release asset), verify them and unpack them into the repository root:
 # acestep -> ext/ACE-Step-1.5/..., musicgen -> lora/... (plus adapters/<name>.sha256 and adapters/<name>.PROVENANCE.txt).
 # usage: bash scripts/fetch_adapters.sh [acestep|musicgen|all] [BASE_URL]      (BASE_URL may be a file:// folder holding the .tar.gz files)
 set -e

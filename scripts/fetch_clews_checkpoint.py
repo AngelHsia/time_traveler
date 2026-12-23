@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download the Discogs-VI CLEWS checkpoint (dvi-clews/) without fetching the whole 8.7 GB Zenodo archive.
 Zenodo record 10.5281/zenodo.15045900, file clews.zip; only these two members are read with HTTP range requests and written to
-<root>/ext/clews/dvi-clews/. The checkpoint is verified against the sha256 of the file used for the paper.
+<root>/ext/clews/dvi-clews/. The checkpoint is verified against the sha256 of the file used for the report.
 usage (repository root): python scripts/fetch_clews_checkpoint.py"""
 import hashlib, io, os, sys, urllib.request, zipfile
 URL = "https://zenodo.org/api/records/15045900/files/clews.zip/content"
@@ -34,7 +34,7 @@ class RangeFile(io.RawIOBase):
         b[:len(data)] = data; self.pos += len(data); return len(data)
 
 zf = zipfile.ZipFile(io.BufferedReader(RangeFile(URL), buffer_size=1 << 26))   # 64 MiB per range request
-names = [n for n in (CKPT, PREFIX + "configuration.yaml") if n in zf.namelist()]   # the two files used for the paper (checkpoint_last.ckpt is not needed)
+names = [n for n in (CKPT, PREFIX + "configuration.yaml") if n in zf.namelist()]   # the two files used for the report (checkpoint_last.ckpt is not needed)
 assert CKPT in names, [n for n in zf.namelist() if n.startswith(PREFIX)]
 os.makedirs(dst, exist_ok=True)
 for n in names:
@@ -46,4 +46,4 @@ for n in names:
     os.replace(out + ".part", out); print("fetched", n, os.path.getsize(out))
 h = hashlib.sha256(); f = open(os.path.join(dst, CKPT), "rb")
 while chunk := f.read(1 << 24): h.update(chunk)
-print("sha256", h.hexdigest()); sys.exit(0 if h.hexdigest() == SHA else "checkpoint sha256 differs from the file used for the paper")
+print("sha256", h.hexdigest()); sys.exit(0 if h.hexdigest() == SHA else "checkpoint sha256 differs from the file used for the report")

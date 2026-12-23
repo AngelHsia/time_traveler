@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fetch the external code and data-independent assets at the revisions used for the paper (see THIRD_PARTY.md). Run from anywhere; the target is
+# Fetch the external code and data-independent assets at the revisions used for the report (see THIRD_PARTY.md). Run from anywhere; the target is
 # ERA_MARKET_ROOT (default: the repository root). Steps: code (clone), pylibs (CLEWS python deps), clews (checkpoint), t2m (Hugging Face snapshot).
 # usage: bash scripts/setup_external.sh [code] [pylibs] [clews] [t2m]      (no argument = code pylibs clews)
 set -euo pipefail

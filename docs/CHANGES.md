@@ -218,7 +218,7 @@ Docstrings and comments that still say `~/era_market` were left untouched. Sever
 | `src/eval_extra/pivot_run.sh` | Not in the original git repository. Recreated from the file on the old server (470 bytes, sha256 `05a55a97eefdf166f2b62c166eaa4a518502ef958823a1d45629d83c82cc900c` before the edit shown above, verified against the text printed from the server). Only line 3 differs (`ERA_MARKET_ROOT`). |
 | `src/316_heldout_v24.sh` | Copied from the original project; driver of the frozen V24 runs (`heldout_V24_{s0,s1,static}`). Only the first `cd` line was edited (see section 1). |
 | `src/166_fetch_pair_audio.py` | Copied from git HEAD. The copy on the old server (mtime 2026-11-25) is an earlier edit without the line that shuffles the pair order before fetching; the set of URLs tried is the same, only the order of the requests differs. |
-| `src/176_alt_youtube_candidates.py` | Not copied: it belongs to an earlier iteration (alternative YouTube videos for the 60-per-cell manifest) and is not part of the pipeline described in the paper. |
+| `src/176_alt_youtube_candidates.py` | Not copied: it belongs to an earlier iteration (alternative YouTube videos for the 60-per-cell manifest) and is not part of the pipeline described in the report. |
 
 ## 3. Known stale text inside unchanged files
 

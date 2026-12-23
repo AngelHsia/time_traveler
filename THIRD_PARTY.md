@@ -29,7 +29,7 @@ Nothing below is copied into this repository: the code is cloned at a pinned com
 | `ACE-Step/Ace-Step1.5` (`acestep-v15-turbo`) | downloaded by the ACE-Step code | MIT (Hub tag) |
 | `stabilityai/stable-audio-open-1.0` (base of SongEcho / MuseControlLite) | `f21265c1e2710b3bd2386596943f0007f55f802e` | Stability AI community license ("other" on the Hub) |
 | Demucs `htdemucs` | via `demucs.pretrained.get_model("htdemucs")` | MIT |
-| CLEWS checkpoint `dvi-clews` | Zenodo 10.5281/zenodo.15045900, `clews.zip` (md5 `1cc63438b41f7b4421ad67be7fe0cd15`), member `dvi-clews/checkpoint_best.ckpt` sha256 `227eb14cb04272d14477c436912b9dde3ccab66d4ba7cdffb1f68e31a26d34ea` (the file used for the paper) | MIT (Zenodo record) |
+| CLEWS checkpoint `dvi-clews` | Zenodo 10.5281/zenodo.15045900, `clews.zip` (md5 `1cc63438b41f7b4421ad67be7fe0cd15`), member `dvi-clews/checkpoint_best.ckpt` sha256 `227eb14cb04272d14477c436912b9dde3ccab66d4ba7cdffb1f68e31a26d34ea` (the file used for the report) | MIT (Zenodo record) |
 
 The Hugging Face hashes are the snapshots recorded in the project notes (`repro/environment.txt` of the original project, 2026-11-03).
 
