@@ -10,7 +10,7 @@ No audio, datasets, model checkpoints, generated audio or logs are included. Wha
 | 1 | Table 1 and Figure 3 from the stored aggregates | CPU | verified, byte-identical |
 | 2 | Era Gap and CLEWS columns recomputed from per-clip embeddings ("Tier B", 236 MB download) | CPU | verified, byte-identical (from a local copy of the bundle; the release download itself is untested) |
 | 3 | Probe read-out and CLEWS scoring of generated audio | generated audio, datasets, CLEWS checkpoint | plumbing verified on a subset |
-| 4 | Generation (ACE-Step, MusicGen, baselines) and training | GPU, model weights, datasets | generation ran for ACE-Step, MuseControlLite, SongEcho, StemFX and base MusicGen; **no training was run**; the adapters of the paper are not released |
+| 4 | Generation (ACE-Step, MusicGen, baselines) and training | GPU, model weights, datasets | generation ran for ACE-Step, MuseControlLite, SongEcho, StemFX and base MusicGen; training was run only for a few steps / 2-3 epochs on a 48-clip subset (MusicGen adapter, ACE-Step LoRA, era adapter and static control), so the commands are known to run but the paper's adapters were not retrained; they are not released |
 
 Not bit-reproducible, as stated in the paper: the ACE-Step sweep points of Figure 3 and the V24 star were generated without fixed decoding seeds; the YouTube audio of Discogs-VI-Sub changes over time; embeddings recomputed on other hardware differ slightly (V-probe validation accuracy 0.498 / 0.529 instead of 0.506 / 0.523).
 
@@ -19,10 +19,12 @@ Not bit-reproducible, as stated in the paper: the ACE-Step sweep points of Figur
 ```bash
 git clone https://github.com/AngelHsia/time_traveler.git && cd time_traveler
 export ERA_MARKET_ROOT=$PWD          # the repository root is the working directory of all scripts (default if unset: ~/era_market)
+mkdir -p logs                        # the job scripts write their logs here and do not create it
 
 bash scripts/setup_envs.sh main                        # ./venv (needs uv); versions in requirements/main.lock.txt
 bash scripts/setup_external.sh code pylibs clews      # ACE-Step, CLEWS, MuseControlLite at pinned commits; CLEWS libraries and checkpoint (2.4 GB)
 bash scripts/setup_envs.sh ace                         # optional, separate environments: ace | mcl | stemfx | ess (mcl needs a Hugging Face login with access to stabilityai/stable-audio-open-1.0)
+(cd ext/ACE-Step-1.5 && ../../venv_ace/bin/python -m acestep.model_downloader)   # ACE-Step weights (9.4 GB, ext/ACE-Step-1.5/checkpoints); the ACE training scripts do not download them, the generation scripts do on first use
 ```
 
 CUDA 12.4 wheels do not run on Blackwell GPUs (use torch >= 2.7 with CUDA 12.8, not tested). Model weights come from the Hugging Face Hub on first use (revisions in `THIRD_PARTY.md`).
@@ -72,7 +74,7 @@ venv/bin/python src/310_independent_probe.py                       # V-probe val
 venv/bin/python scripts/fig2_probe_confusion.py                    # Figure 2 and the statistics of Section 3.1
 ```
 
-### ACE-Step 1.5 (generation ran; training not run)
+### ACE-Step 1.5 (generation and short training runs verified; paper-length training not run)
 
 ```bash
 venv/bin/python src/136_ace_lora_data.py && venv/bin/python src/232_ace_lora_data_aug.py      # era LoRA training data
@@ -84,7 +86,7 @@ ERA_LORA=$L bash src/222_era_adapter.sh <gpu> on_lora_aug_e24_static_s0 static 2
 
 The inference settings of Table 1 / Figure 3 are selected by `src/eval_extra/pivot_ace_gen.py <setting> <s0|s1|s2|s3|static>` (fixed decoding seed: `PIVOT_FIXSEED=1`; V24: `PIVOT_DS=V`) and driven by `src/eval_extra/pivot_night.py <gpu>` (`NIGHT=2` for seeds 2, 3), `pivot_ace_sweep.sh`, `pivot_ace_v24.sh`, `pivot_ace_v24_cover05.sh` and `316_heldout_v24.sh {s0,s1,static}`.
 
-### MusicGen-Melody adapter and controls (base-model generation ran; training not run)
+### MusicGen-Melody adapter and controls (short training run verified; paper-length training and the controls not run)
 
 ```bash
 venv/bin/python src/98_era_axis_lora.py --z A_eraz_onehot_s0 --name ax_onehot_pfx16 --prefix 16 --seed 0 --steps 3000 --bs 8 --lr 1e-4 --pdrop 0.1   # seeds 1, 2: --name ..._s1 --seed 1, ..._s2 --seed 2
