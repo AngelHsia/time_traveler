@@ -131,4 +131,4 @@ Several scripts patch each other by exact text, so files in `src/` must keep the
 
 ## License
 
-Apache-2.0 for the code (`LICENSE`). `data_lists/` is derived from Discogs-VI-YT metadata (CC BY-NC-SA 4.0). External code, models and data keep their own licenses (`THIRD_PARTY.md`); the MusicGen-Melody, MERT and MuQ weights are CC-BY-NC-4.0, so derived results are for non-commercial use.
+Apache-2.0 for the code (`LICENSE`). `data_lists/` is derived from Discogs-VI-YT metadata (CC BY-NC-SA 4.0). The Tier B release asset holds embeddings only, no audio: per-clip embeddings and probe outputs of the evaluated sets, and `V_feature_slices.npz` (MERT layer 22 and MuQ layer 9 features of the 4,746 Discogs-VI-Sub clips); like the Discogs-VI-Sub clips they are derived from, these are shared for non-commercial use under CC BY-NC-SA 4.0. External code, models and data keep their own licenses (`THIRD_PARTY.md`); the MusicGen-Melody, MERT and MuQ weights are CC-BY-NC-4.0, so derived results are for non-commercial use.
