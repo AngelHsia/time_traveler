@@ -1,0 +1,21 @@
+# `venv_ace` (Python 3.11): ACE-Step 1.5 LoRA / era-adapter training and generation (src/136_*, 137_*, 220_*, 221_*, 222_*, 232_*, 233_*, eval_extra/pivot_ace_*).
+# NOT re-installed or run during the clean-up. Versions as recorded for the paper runs (repro/environment.txt, 2026-11-03); the ACE-Step checkout
+# (scripts/setup_external.sh) has its own requirements, install those first (`uv pip install -e ext/ACE-Step-1.5`) and then these pins.
+--extra-index-url https://download.pytorch.org/whl/cu128
+accelerate==1.15.0
+diffusers==0.39.0
+huggingface_hub==0.36.2
+librosa==0.11.0
+numpy==2.4.6
+peft==0.21.2
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.17.1
+soundfile==0.14.0
+torch==2.10.0+cu128
+torch-einops-utils==0.2.0
+torchao==0.16.0
+torchaudio==2.10.0+cu128
+torchcodec==0.17.0
+torchmetrics==1.9.0
+transformers==4.57.6

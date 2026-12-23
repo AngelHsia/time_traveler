@@ -1,0 +1,6 @@
+# installed with `--target pylibs_clews` (see scripts/setup_external.sh); versions as found in pylibs_clews of the old server
+einops==0.8.2
+nnaudio==0.3.4
+omegaconf==2.4.0
+antlr4-python3-runtime==4.9.3
+pyyaml==6.0.4

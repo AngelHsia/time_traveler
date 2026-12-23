@@ -1,0 +1,17 @@
+# `venv_mcl` (Python 3.11): SongEcho / MuseControlLite baselines (src/27_musecontrol.py, src/100_songecho_sao.py). pivot_report.py also ran here but works in `venv`.
+# NOT re-installed or run during the clean-up. Versions as recorded for the paper runs (repro/environment.txt). The base model stabilityai/stable-audio-open-1.0 is gated
+# on Hugging Face: accept its terms and log in before running these scripts.
+accelerate==1.15.0
+diffusers @ git+https://github.com/fundwotsai2001/diffusers.git@005980c6ef4830b746caf1b4a42bf9facb3cf092
+huggingface_hub==0.36.2
+librosa==0.11.0
+numpy==2.4.6
+pyloudnorm==0.2.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.17.1
+soundfile==0.14.0
+torch==2.6.0+cu124
+torchaudio==2.6.0+cu124
+torchsde==0.2.6
+transformers==4.46.1

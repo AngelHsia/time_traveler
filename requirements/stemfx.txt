@@ -1,0 +1,9 @@
+# `venv_stemfx` (Python 3.11): StemFX baselines (src/211_stemfx_baseline.py, src/215_stemfx_pipeline.sh).
+# NOT re-installed or run during the clean-up. Only the package version is documented in the original project (stemfx 0.2.0, which provides the `multiafx` module);
+# the versions of the other packages of this environment were not recorded.
+stemfx==0.2.0
+pandas
+numpy
+soundfile
+torch
+torchaudio

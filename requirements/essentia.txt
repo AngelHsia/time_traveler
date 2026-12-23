@@ -1,0 +1,8 @@
+# `venv_ess` (Python 3.11): HPCP chroma (src/143_hpcp_chroma.py, src/eval_extra/pivot_hpcp.py) and Discogs-EffNet tags (src/49a_tags_real.py).
+# Versions as recorded for the paper runs; Essentia is AGPL-3.0 (see THIRD_PARTY.md).
+essentia-tensorflow==2.1b6.dev1389
+librosa==0.11.0
+numpy==2.4.6
+scikit-learn==1.9.1
+scipy==1.17.1
+soundfile==0.14.0
