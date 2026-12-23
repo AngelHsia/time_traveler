@@ -33,6 +33,13 @@ Nothing below is copied into this repository: the code is cloned at a pinned com
 
 The Hugging Face hashes are the snapshots recorded in the project notes (`repro/environment.txt` of the original project, 2026-11-03).
 
+## Released adapters (GitHub Release asset, not in git)
+
+| Bundle | Content | Base model | License of the release |
+|---|---|---|---|
+| `adapters_musicgen.tar.gz` | 9 LoRA adapters with prefix projection (`ax_onehot_pfx16`, `ax_shuf_pfx16_s*`, `ax_ctrlc_pfx16*`) and their z statistics | `facebook/musicgen-melody` (CC-BY-NC-4.0) | CC BY-NC 4.0, non-commercial |
+| `adapters_acestep.tar.gz` | era LoRA, 4 era adapters, 1 static control | `ACE-Step/Ace-Step1.5` `acestep-v15-turbo` (MIT) | non-commercial research use (CC BY-NC 4.0): trained on clips of the MAIL course data, which is not redistributable; no audio is included |
+
 ## Datasets
 
 | Dataset | Role | Availability |

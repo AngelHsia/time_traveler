@@ -56,3 +56,5 @@ __pycache__/
 token*
 *_token*
 .huggingface/
+/adapters/
+/adapters_*.tar.gz

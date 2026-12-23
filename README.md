@@ -1,7 +1,7 @@
 # Time-Traveler: Shifting Cover Songs Across Eras
 
 Code and stored results for the paper *Time-Traveler: Shifting Cover Songs Across Eras*: era-conditioned cover-song generation (ACE-Step 1.5 and MusicGen-Melody adapters), the era probes that measure the shift (Era Gap) and the CLEWS content metric.
-No audio, datasets, model checkpoints, generated audio or logs are included. What was actually run during the clean-up, and what was not, is in [VERIFICATION.md](VERIFICATION.md).
+No audio, datasets, base-model weights, generated audio or logs are in git; the trained adapters of the paper are a separate GitHub Release asset (`scripts/fetch_adapters.sh`, see below). What was actually run during the clean-up, and what was not, is in [VERIFICATION.md](VERIFICATION.md).
 
 ## What can be reproduced
 
@@ -10,7 +10,7 @@ No audio, datasets, model checkpoints, generated audio or logs are included. Wha
 | 1 | Table 1 and Figure 3 from the stored aggregates | CPU | verified, byte-identical |
 | 2 | Era Gap and CLEWS columns recomputed from per-clip embeddings ("Tier B", 236 MB download) | CPU | verified, byte-identical (from a local copy of the bundle; the release download itself is untested) |
 | 3 | Probe read-out and CLEWS scoring of generated audio | generated audio, datasets, CLEWS checkpoint | plumbing verified on a subset |
-| 4 | Generation (ACE-Step, MusicGen, baselines) and training | GPU, model weights, datasets | generation ran for ACE-Step, MuseControlLite, SongEcho, StemFX and base MusicGen; training was run only for a few steps / 2-3 epochs on a 48-clip subset (MusicGen adapter, ACE-Step LoRA, era adapter and static control), so the commands are known to run but the paper's adapters were not retrained; they are not released |
+| 4 | Generation (ACE-Step, MusicGen, baselines) and training | GPU, model weights, datasets | generation ran for ACE-Step, MuseControlLite, SongEcho, StemFX and base MusicGen; training was run only for a few steps / 2-3 epochs on a 48-clip subset (MusicGen adapter, ACE-Step LoRA, era adapter and static control), so the commands are known to run; the paper's adapters were not retrained, they are a Release asset (below) and were checked by generating with the MusicGen headline adapter and the ACE-Step era adapter s0 |
 
 Not bit-reproducible, as stated in the paper: the ACE-Step sweep points of Figure 3 and the V24 star were generated without fixed decoding seeds; the YouTube audio of Discogs-VI-Sub changes over time; embeddings recomputed on other hardware differ slightly (V-probe validation accuracy 0.498 / 0.529 instead of 0.506 / 0.523).
 
@@ -74,6 +74,14 @@ venv/bin/python src/310_independent_probe.py                       # V-probe val
 venv/bin/python scripts/fig2_probe_confusion.py                    # Figure 2 and the statistics of Section 3.1
 ```
 
+### Trained adapters of the paper (Release asset, 625 MB; replaces the training steps below)
+
+```bash
+bash scripts/fetch_adapters.sh all      # or `acestep` (304 MB) / `musicgen` (320 MB): download, sha256 check, unpack into ext/ACE-Step-1.5/ and lora/
+```
+
+`acestep`: era LoRA `ace_lora_out_aug_e3/final`, era adapters `ace_era_adapter_on_lora_aug_e24_dose5p0_s{0..3}`, static control `..._static_s0`. `musicgen`: `ax_onehot_pfx16{,_s1,_s2}`, `ax_shuf_pfx16_s{0,1,2}`, `ax_ctrlc_pfx16{,_s1,_s2}` (LEACE-z), each with the `lora/<name>_zstats.npz` that `99b_era_axis_gen.py` reads. They are the files of the paper (sha256 in `adapters/*.sha256` after unpacking). One edit: the ACE-Step era adapters stored an absolute path with a user name in `args['lora']`, now the relative path used here; tensors are unchanged (`adapters/acestep.PROVENANCE.txt` lists both hashes). The base-model weights are not included. Status: see `VERIFICATION.md`.
+
 ### ACE-Step 1.5 (generation and short training runs verified; paper-length training not run)
 
 ```bash
@@ -97,7 +105,7 @@ bash src/eval_extra/pivot_shuf.sh <gpu> <0|1|2>                    # shuffled-la
 # LEACE-z control (needs the Discogs-EffNet files discogs-effnet-bs64-1.pb, genre_discogs400-discogs-effnet-1.{pb,json} from https://essentia.upf.edu/models/ in ess_models/)
 venv_ess/bin/python src/49a_tags_real.py   # loops over datasets A and B; B is not part of this release: it stops with an error after the A files are written
 venv/bin/python src/03_stats.py --ds A && CLS=1 venv/bin/python src/97_era_encoder.py mert leace    # -> emb/A_eraz_mert_leacec0.0_s0.npy; seeds 1, 2 are `pivot_leace_*` jobs of pivot_night.py
-HPCP_CHROMA=1 venv/bin/python src/99b_era_axis_gen.py --name ax_onehot_pfx16 --z A_eraz_onehot_s0 --gm 3 --ge 10 --outdir gen_demo_old_adapter --seeds 0 --eras neutral 1960s 1970s 1980s 1990s 2000s 2010s   # first A24 full-mix seed
+HPCP_CHROMA=1 venv/bin/python src/99b_era_axis_gen.py --name ax_onehot_pfx16 --z A_eraz_onehot_s0 --gm 3 --ge 10 --outdir gen_demo_old_adapter --seeds 0 --eras neutral 1960s 1970s 1980s 1990s 2000s 2010s   # first A24 full-mix seed; needs lora/ax_onehot_pfx16{,_zstats.npz} (train above, or `bash scripts/fetch_adapters.sh musicgen`)
 ```
 
 ### Baselines
@@ -133,4 +141,4 @@ Several scripts patch each other by exact text, so files in `src/` must keep the
 
 ## License
 
-Apache-2.0 for the code (`LICENSE`). `data_lists/` is derived from Discogs-VI-YT metadata (CC BY-NC-SA 4.0). The Tier B release asset holds embeddings only, no audio: per-clip embeddings and probe outputs of the evaluated sets, and `V_feature_slices.npz` (MERT layer 22 and MuQ layer 9 features of the 4,746 Discogs-VI-Sub clips); like the Discogs-VI-Sub clips they are derived from, these are shared for non-commercial use under CC BY-NC-SA 4.0. External code, models and data keep their own licenses (`THIRD_PARTY.md`); the MusicGen-Melody, MERT and MuQ weights are CC-BY-NC-4.0, so derived results are for non-commercial use.
+Apache-2.0 for the code (`LICENSE`). `data_lists/` is derived from Discogs-VI-YT metadata (CC BY-NC-SA 4.0). The Tier B release asset holds embeddings only, no audio: per-clip embeddings and probe outputs of the evaluated sets, and `V_feature_slices.npz` (MERT layer 22 and MuQ layer 9 features of the 4,746 Discogs-VI-Sub clips); like the Discogs-VI-Sub clips they are derived from, these are shared for non-commercial use under CC BY-NC-SA 4.0. External code, models and data keep their own licenses (`THIRD_PARTY.md`); the MusicGen-Melody, MERT and MuQ weights are CC-BY-NC-4.0, so derived results are for non-commercial use. The adapters (Release asset) hold weights only, no audio; they were trained on clips of the MAIL course data, those for MusicGen-Melody derive from CC-BY-NC-4.0 weights, and both bundles are shared for non-commercial research use (CC BY-NC 4.0).
