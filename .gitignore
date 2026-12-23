@@ -1,0 +1,51 @@
+# Everything generated or downloaded at run time stays out of git.
+# The repository root is ERA_MARKET_ROOT (see README), so these paths are relative to it.
+/venv*/
+/ext/
+/pylibs_clews/
+/bin/
+/data/
+/emb/
+/stems*/
+/lora/
+/ace_lora/
+/dvi_pairs/
+/gen*/
+/pivot_*/
+/mcl_gen/
+/stemfx_*/
+/sao_*/
+/ace_*/
+/eval_extra_tmp/
+/logs/
+/cache/
+/checkpoints/
+/tmp/
+*.done
+*.log
+
+# audio, model weights and caches
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+/*.npy
+/*.npz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# credentials
+.env
+.env.*
+*.pem
+*.key
+.netrc
+token*
+*_token*
+.huggingface/
